@@ -1,0 +1,1 @@
+Purpose of this assignment is to evaluate the use of generative AI tools for sprites/audio in game development.
